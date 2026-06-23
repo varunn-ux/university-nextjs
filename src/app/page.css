@@ -1,0 +1,294 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+  width:95%;
+  max-width:1800px;
+  margin:auto;
+}
+
+/* TOP BAR */
+
+.top-bar{
+  background:#e7e2eb;
+  padding:12px 0;
+}
+
+.top-bar .container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.top-links{
+  display:flex;
+  gap:28px;
+  flex-wrap:wrap;
+}
+
+.top-links a{
+  text-decoration:none;
+  color:#7a3f98;
+  font-size:14px;
+  font-weight:600;
+}
+
+.top-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.outline-btn{
+  text-decoration:none;
+  color:#7a3f98;
+  border:1.5px solid #7a3f98;
+  border-radius:40px;
+  padding:12px 22px;
+  font-size:14px;
+  font-weight:700;
+}
+
+/* MAIN NAV */
+
+.main-nav{
+  background:#e9dfda;
+  padding:18px 0;
+}
+
+.main-nav .container{
+  display:flex;
+  align-items:center;
+}
+
+.logo{
+  margin-right:70px;
+}
+
+.logo img{
+  width:140px;
+  height:auto;
+  display:block;
+}
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:34px;
+  align-items:center;
+}
+
+.menu li a{
+  text-decoration:none;
+  color:#000;
+  font-size:16px;
+  font-weight:600;
+  text-transform:uppercase;
+  transition:.3s;
+}
+
+.menu li a:hover{
+  color:#7a3f98;
+}
+
+/* Responsive */
+
+@media(max-width:1200px){
+
+  .top-bar .container,
+  .main-nav .container{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .menu{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .top-links{
+    justify-content:center;
+  }
+}
+
+
+@media (max-width:768px){
+
+  .menu{
+      flex-direction:column;
+      gap:20px;
+      text-align:center;
+  }
+
+  .main-nav .container{
+      flex-direction:column;
+  }
+
+  .logo{
+      margin-right:0;
+      margin-bottom:25px;
+  }
+
+  .top-links{
+      flex-direction:column;
+      align-items:center;
+      gap:15px;
+  }
+
+  .top-buttons{
+      flex-direction:column;
+      width:100%;
+      align-items:center;
+  }
+
+  .outline-btn{
+      width:250px;
+      text-align:center;
+  }
+}
+
+.hero-section{
+  position:relative;
+  min-height:700px;
+  background:url("https://cyan-weasel-571767.hostingersite.com/wp-content/uploads/2026/06/14-1_11.webp");
+  background-size:cover;
+  background-position:center;
+  overflow:hidden;
+}
+
+.hero-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:1400px;
+  margin:auto;
+  padding:120px 50px;
+  color:#fff;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:80px;
+}
+
+.hero-left{
+  max-width:550px;
+}
+
+.hero-left h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero-left p{
+  font-size:24px;
+  line-height:1.7;
+  margin-bottom:25px;
+}
+
+.rank-box{
+  margin-top:40px;
+}
+
+.rank-box h2{
+  font-size:52px;
+}
+
+.rank-box span{
+  font-size:22px;
+}
+
+.hero-right{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:50px;
+}
+
+.stat h3{
+  font-size:52px;
+  margin-bottom:8px;
+}
+
+.stat p{
+  font-size:20px;
+}
+
+.achievement-strip{
+  position:absolute;
+  right:0;
+  top:0;
+  height:100%;
+  width:190px;
+
+  background:rgba(18,28,45,.75);
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:25px;
+  z-index:3;
+}
+
+.achievement-strip img{
+  width:110px;
+  height:110px;
+  object-fit:contain;
+  border-radius:50%;
+  background:#fff;
+}
+
+@media(max-width:1024px){
+
+  .hero-content{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-right{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .achievement-strip{
+    position:relative;
+    width:100%;
+    height:auto;
+    flex-direction:row;
+    flex-wrap:wrap;
+    padding:30px;
+  }
+}
+
+@media(max-width:768px){
+
+  .hero-left h1{
+    font-size:42px;
+  }
+
+  .hero-left p{
+    font-size:18px;
+  }
+
+  .hero-right{
+    grid-template-columns:1fr;
+  }
+
+  .stat h3{
+    font-size:38px;
+  }
+}
+
+body{
+  font-family: 'Inter', sans-serif;
+}
